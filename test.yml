@@ -1,4 +1,13 @@
 ---
-- hosts: all
+- name: Testing andrewrothstein.kubent
+  hosts: all
   roles:
-  - role: '{{ playbook_dir }}'
+    - role: '{{ playbook_dir }}'
+  tasks:
+    - name: Executing 'kubent --version'
+      ansible.builtin.command: kubent --version
+      changed_when: false
+      register: kubent_test_output
+    - name: Output from 'kubent --version'
+      ansible.builtin.debug:
+        msg: '{{ kubent_test_output.stdout }}{{ kubent_test_output.stderr }}'

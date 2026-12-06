@@ -1,6 +1,6 @@
 ---
 # defaults file for kubent
-kubent_ver: 0.7.0
+kubent_ver: 0.7.3
 kubent_mirror: https://github.com/doitintl/kube-no-trouble/releases/download
 kubent_arch_map:
   aarch64: arm64
@@ -30,3 +30,36 @@ kubent_checksums:
     darwin-amd64: sha256:37c4051299c8059ce708d399bfe05859475a36bbee47a16e8b5a5cdb00d8ae1c
     # https://github.com/doitintl/kube-no-trouble/releases/download/0.7.0/kubent-0.7.0-windows-amd64.tar.gz
     windows-amd64: sha256:3bb09f040917cdffedceb6a27bad902365c25645ca44a2c41dd1a4709f56ef38
+  '0.7.1':
+    # https://github.com/doitintl/kube-no-trouble/releases/download/0.7.1/kubent-0.7.1-linux-arm64.tar.gz
+    linux-arm64: sha256:d47426639575b84a5ec8f9a285488d7a6d4a1a4a4fca1adfa04695fde4282d3a
+    # https://github.com/doitintl/kube-no-trouble/releases/download/0.7.1/kubent-0.7.1-linux-amd64.tar.gz
+    linux-amd64: sha256:bfef2ce468a4436631004eb17272d90c306cc329628e67d4e0cb54b2c44dff2c
+    # https://github.com/doitintl/kube-no-trouble/releases/download/0.7.1/kubent-0.7.1-darwin-arm64.tar.gz
+    darwin-arm64: sha256:adf769772a74d3a62098e78e33c101462d2c1606ee48ff7b6b7f43f11a1ed209
+    # https://github.com/doitintl/kube-no-trouble/releases/download/0.7.1/kubent-0.7.1-darwin-amd64.tar.gz
+    darwin-amd64: sha256:f8b1d431f7c5ede4cf969ae5ee82b7675023036a87d98684854f8ff2a8caaf4f
+    # https://github.com/doitintl/kube-no-trouble/releases/download/0.7.1/kubent-0.7.1-windows-amd64.tar.gz
+    windows-amd64: sha256:33f1c4158220db0481cf2828d47fe95f5a140584fc3ddf13fe06f6593b4f725c
+  '0.7.2':
+    # https://github.com/doitintl/kube-no-trouble/releases/download/0.7.2/kubent-0.7.2-linux-arm64.tar.gz
+    linux-arm64: sha256:acaf473630a40557fa8081d5db27334946338b74571feadb970ce43560e660cc
+    # https://github.com/doitintl/kube-no-trouble/releases/download/0.7.2/kubent-0.7.2-linux-amd64.tar.gz
+    linux-amd64: sha256:dbca0ee45390c3360582ac26dc3860b3b27dc3699c1fc5969ef014e6f21ac1d6
+    # https://github.com/doitintl/kube-no-trouble/releases/download/0.7.2/kubent-0.7.2-darwin-arm64.tar.gz
+    darwin-arm64: sha256:88b2f51d4627a45b7aca6cad8b36e70b9e652b3d4858b002aad979bab971059d
+    # https://github.com/doitintl/kube-no-trouble/releases/download/0.7.2/kubent-0.7.2-darwin-amd64.tar.gz
+    darwin-amd64: sha256:551f023e05bcc901a5be3eb6864fe2dac8b489ad77470a7db6132f0b8a89aff3
+    # https://github.com/doitintl/kube-no-trouble/releases/download/0.7.2/kubent-0.7.2-windows-amd64.tar.gz
+    windows-amd64: sha256:d614409f23125d3a9ee963342deae6f67e985cee75093a3269358ae84aeb57f0
+  '0.7.3':
+    # https://github.com/doitintl/kube-no-trouble/releases/download/0.7.3/kubent-0.7.3-linux-arm64.tar.gz
+    linux-arm64: sha256:f6f669e19414b6ea3201103791d5c0965ad5c6f20cd6efbd5265d08d7bf6e478
+    # https://github.com/doitintl/kube-no-trouble/releases/download/0.7.3/kubent-0.7.3-linux-amd64.tar.gz
+    linux-amd64: sha256:ac96ace138f18a864a6b5bd64643cecbab2887f868da35853812cfdecd307b6d
+    # https://github.com/doitintl/kube-no-trouble/releases/download/0.7.3/kubent-0.7.3-darwin-arm64.tar.gz
+    darwin-arm64: sha256:23d5ae5b7ecb46e870be555d87f1a7792a8d170a8fe488da63a5a31fcca5b176
+    # https://github.com/doitintl/kube-no-trouble/releases/download/0.7.3/kubent-0.7.3-darwin-amd64.tar.gz
+    darwin-amd64: sha256:e6682a9595ee2767f0dd633c61006ccc2492e641ed64146d17aca671578e9e48
+    # https://github.com/doitintl/kube-no-trouble/releases/download/0.7.3/kubent-0.7.3-windows-amd64.tar.gz
+    windows-amd64: sha256:c248d1287f28b25bd9dfac7173b01e77ae31d608c3b1ce0fd90856b5c82d1a64
